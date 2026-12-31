@@ -1,0 +1,13 @@
+# C: kompiliertes Programm
+simulator/pumpe
+
+# Python
+.venv/
+__pycache__/
+
+# Erzeugte Daten
+daten/*.csv
+daten/*.db
+
+# macOS
+.DS_Store
